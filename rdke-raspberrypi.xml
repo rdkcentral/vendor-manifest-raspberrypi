@@ -5,16 +5,16 @@
     <remote fetch="https://github.com/h1712" name="h1712" />
     <remote fetch="https://git.yoctoproject.org" name="oe" review="https://git.yoctoproject.org" />
 
-    <project groups="buildscripts" name="build-scripts" path="scripts" remote="h1712" revision="refs/heads/feature/RDKOSS-1199-wrynose">
+    <project groups="buildscripts" name="build-scripts" path="scripts" remote="rdkcentral" revision="refs/heads/support/wrynose">
         <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_SCRIPTS" />
     </project>
 
     
-    <submanifest name="common" project="rdke-generic-manifest" manifest-name="rdke-common-layers.xml" path="rdke/common" remote="h1712" revision="refs/heads/feature/rdke-wrynose">
+    <submanifest name="common" project="rdke-generic-manifest" manifest-name="rdke-common-layers.xml" path="rdke/common" remote="rdkcentral" revision="refs/heads/support/wrynose">
     </submanifest>
 
     
-    <submanifest name="configs" project="rdke-generic-manifest" manifest-name="rdke-configs-layers.xml" path="rdke/configs" remote="h1712" revision="refs/heads/feature/rdke-wrynose">
+    <submanifest name="configs" project="rdke-generic-manifest" manifest-name="rdke-configs-layers.xml" path="rdke/configs" remote="rdkcentral" revision="refs/heads/support/wrynose">
     </submanifest>
 
     
@@ -32,7 +32,7 @@
         <annotation name="MANIFEST_EXPORT_PATH1" value="MANIFEST_PATH_BBLAYERS_TEMPLATE" />
     </project>
     
-    <project groups="layers" name="meta-image-support-rdke" path="rdke/vendor/meta-image-support-rdke" remote="h1712" revision="refs/heads/feature/rdke-wrynose">
+    <project groups="layers" name="meta-image-support-rdke" path="rdke/vendor/meta-image-support-rdke" remote="rdkcentral" revision="refs/heads/support/wrynose">
         <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_IMAGE_SUPPORT_RDKE" />
     </project>
 
